@@ -1,0 +1,114 @@
+
+ h1 {
+    text-align: center;
+}
+
+.startrubrik{color:rgb(69, 29, 7);
+
+}
+
+.tomatrubrik{color: brown
+
+}
+
+.lasagnerubrik{color: brown;
+
+}
+
+.chockladrubrik{color: rgb(67, 31, 101);
+
+
+}
+
+.chockladrubrik2{color: rgb(67, 31, 101);}
+
+.upplevelse{color: rgb(67, 31, 101) ;
+
+}
+
+
+
+h2{text-align: center;
+
+}
+
+h2{color: brown;
+
+}
+
+p{text-align:center ;
+
+} p{color: black;
+
+}
+
+h3{text-align: center;
+
+} h3{color:brown;
+
+}
+
+a{color:black;
+
+} 
+
+nav{text-align: center;
+
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+
+.wrapper2 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+.wrapper3 {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0 auto;
+  width: fit-content;
+}
+
+
+.center-image{
+    display: block; 
+  margin: 0 auto;
+
+}
+
+.center-image2{
+  display: block;
+  margin: auto;
+
+}
+
+.startpics{text-align: center;
+
+}
+
+.icalänkrubrik{text-align: center;
+
+}
+
+.center-link{ display: block;
+  text-align: center;
+  margin: 0 auto;
+
+}
+
+.hoppaöver{color: brown;
+  
+
+}
